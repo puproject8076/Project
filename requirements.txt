@@ -23,6 +23,6 @@ openpyxl
 # --- Timezone ---
 pytz
 
-python-3.11.9
+
 
 
