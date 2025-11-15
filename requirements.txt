@@ -10,7 +10,8 @@ groq
 requests
 
 # --- OCR (條件安裝：只有 Python < 3.12 才安裝新版本) ---
-ddddocr==1.4.11 ; python_version < "3.12"
+ddddocr>=1.5.0
+
 # 若 Python >= 3.12，dddocr 會自動跳過，不會報錯
 
 # --- Playwright ---
@@ -22,6 +23,7 @@ openpyxl
 
 # --- Timezone ---
 pytz
+
 
 
 
