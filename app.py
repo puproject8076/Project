@@ -686,7 +686,8 @@ def process_invoice():
 
         def run(playwright: Playwright) -> None:
             browser = playwright.chromium.launch(
-                headless=False,
+                #headless=False
+                headless=True,
                 args=["--window-position=-2000,0"]
             )
             context = browser.new_context()
@@ -834,3 +835,4 @@ def export_transactions():
 if __name__ == '__main__':
 
     app.run(host='0.0.0.0', port=5000, debug=True)
+
