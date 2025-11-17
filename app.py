@@ -261,6 +261,11 @@ def run_invoice_process(playwright: Playwright, invoice_data, path, user_id):
 # ... (您的 /save_financial_goal, /get_financial_goals, /delete_financial_goal, /clear_all_expense_goals, /clear_all_saving_goals 路由) ...
 # ... (您的 /chat 路由) ...
 
+@app.route('/', methods=['GET'])
+def index():
+    return "Invoice Backend Service is running!", 200
+
+
 
 @app.route('/process_invoice', methods=['POST'])
 def process_invoice():
@@ -847,3 +852,4 @@ if __name__ == '__main__':
     # 注意：在部署環境中，請使用 gunicorn 或 uWSGI 啟動應用，例如：
     # gunicorn app:app -b 0.0.0.0:5000 
     app.run(host='0.0.0.0', port=5000, debug=True)
+
